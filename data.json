@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1777681453500,
+    "date": "02/05/2026, 07.24.13",
+    "description": "makan siang 20000",
+    "category": "makanan",
+    "amount": 20000,
+    "advice": "Pilihan makan siang yang hemat, pertahankan pengeluaran seperti ini."
+  },
+  {
+    "id": 1777691376661,
+    "date": "02/05/2026, 10.09.36",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran transportasi Anda masih dalam batas wajar."
+  },
+  {
+    "id": 1777692792615,
+    "date": "02/05/2026, 10.33.12",
+    "description": "makan siang 20000",
+    "category": "makanan",
+    "amount": 20000,
+    "advice": "Pengeluaran makan siang ini masih wajar dan terkendali."
+  }
+]
